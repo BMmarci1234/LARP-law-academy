@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="LARP Law Academy - Understand your rights in Los Angeles (roleplay learning center)." />
+    <title>LARP Law Academy</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          const raw = localStorage.getItem("larpLawAcademy:v1");
+          const theme = raw ? (JSON.parse(raw).theme || "dark") : "dark";
+          const useDark = theme !== "light";
+          if (useDark) document.documentElement.classList.add("dark");
+        } catch {}
+      })();
+    </script>
+
+    <!-- Tailwind (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                950: "#06121f",
+                900: "#0A2540",
+                800: "#0E2E52",
+                700: "#13365f",
+                600: "#00D4FF"
+              }
+            }
+          }
+        }
+      };
+    </script>
+
+    <link rel="stylesheet" href="./css/custom.css" />
+  </head>
+
+  <body class="min-h-full bg-slate-50 text-slate-900 dark:bg-brand-950 dark:text-slate-50">
+    <div class="min-h-full flex flex-col">
+      <!-- Top bar -->
+      <header class="sticky top-0 z-30 border-b border-slate-200/70 dark:border-slate-800/70 bg-white/80 dark:bg-brand-950/70 backdrop-blur">
+        <div class="mx-auto max-w-6xl px-4 py-3 flex items-center gap-3">
+          <div class="flex items-center gap-3">
+            <img
+              src="./assets/images/LARP_LOGO.png"
+              alt="LARP logo"
+              class="h-10 w-10 rounded-xl object-contain bg-white/70 dark:bg-white/10 border border-slate-200/70 dark:border-white/10"
+              onerror="this.style.display='none'"
+            />
+            <img
+              src="./assets/images/LARP_GOV_LOGO.png"
+              alt="LA government logo"
+              class="hidden sm:block h-10 w-10 rounded-xl object-contain bg-white/70 dark:bg-white/10 border border-slate-200/70 dark:border-white/10"
+              onerror="this.style.display='none'"
+            />
+            <div class="leading-tight">
+              <div class="font-extrabold text-base sm:text-lg">LARP Law Academy</div>
+              <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Understand your rights in Los Angeles (roleplay)</div>
+            </div>
+          </div>
+
+          <div class="ml-auto flex items-center gap-2">
+            <nav class="hidden md:flex items-center gap-1 text-sm font-semibold">
+              <a class="navlink px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/home">Home</a>
+              <a class="navlink px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/learn">Learn</a>
+              <a class="navlink px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/quizzes">Quizzes</a>
+              <a class="navlink px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/government">Government</a>
+              <a class="navlink px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/police">Police</a>
+              <a class="navlink px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/courts">Courts</a>
+              <a class="navlink px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/resources">Resources</a>
+              <a class="navlink px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/progress">Progress</a>
+            </nav>
+
+            <button
+              id="menuBtn"
+              class="md:hidden px-3 py-2 rounded-xl border border-slate-200/70 dark:border-white/10 bg-white dark:bg-white/10 text-sm font-extrabold hover:bg-slate-50 dark:hover:bg-white/15"
+              type="button"
+              title="Menu"
+            >
+              Menu
+            </button>
+
+            <button
+              id="themeToggle"
+              class="px-3 py-2 rounded-xl border border-slate-200/70 dark:border-white/10 bg-white dark:bg-white/10 text-sm font-extrabold hover:bg-slate-50 dark:hover:bg-white/15"
+              type="button"
+              title="Toggle light/dark mode"
+            >
+              Theme
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main -->
+      <main class="flex-1">
+        <div class="mx-auto max-w-6xl px-4 py-5">
+          <div id="app" class="min-h-[40vh]"></div>
+        </div>
+        <div class="bottom-nav-spacer md:hidden"></div>
+      </main>
+
+      <!-- Mobile bottom nav -->
+      <nav class="md:hidden fixed bottom-0 left-0 right-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-brand-950/70 backdrop-blur">
+        <div class="mx-auto max-w-6xl px-4 py-2 grid grid-cols-4 gap-2 text-xs font-bold">
+          <a class="navlink flex flex-col items-center gap-1 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/home">Home</a>
+          <a class="navlink flex flex-col items-center gap-1 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/learn">Learn</a>
+          <a class="navlink flex flex-col items-center gap-1 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/quizzes">Quizzes</a>
+          <a class="navlink flex flex-col items-center gap-1 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10" href="#/progress">Progress</a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div id="drawerOverlay" class="hidden fixed inset-0 z-50 bg-black/50"></div>
+    <aside id="mobileDrawer" class="hidden fixed top-0 right-0 z-50 h-full w-[86%] max-w-sm p-4">
+      <div class="glass-card slide-in h-full rounded-2xl p-4 shadow-2xl">
+        <div class="flex items-center justify-between">
+          <div class="font-extrabold">Navigation</div>
+          <button id="drawerClose" class="px-3 py-2 rounded-xl border border-white/10 bg-white/10 text-sm font-extrabold hover:bg-white/15" type="button">Close</button>
+        </div>
+        <div class="mt-4 grid gap-2 text-sm font-extrabold">
+          <a class="drawerLink px-3 py-3 rounded-xl hover:bg-white/10" href="#/home">Home</a>
+          <a class="drawerLink px-3 py-3 rounded-xl hover:bg-white/10" href="#/learn">Learn</a>
+          <a class="drawerLink px-3 py-3 rounded-xl hover:bg-white/10" href="#/quizzes">Quizzes</a>
+          <a class="drawerLink px-3 py-3 rounded-xl hover:bg-white/10" href="#/government">Government</a>
+          <a class="drawerLink px-3 py-3 rounded-xl hover:bg-white/10" href="#/police">Police & Rights</a>
+          <a class="drawerLink px-3 py-3 rounded-xl hover:bg-white/10" href="#/courts">Courts</a>
+          <a class="drawerLink px-3 py-3 rounded-xl hover:bg-white/10" href="#/resources">Resources</a>
+          <a class="drawerLink px-3 py-3 rounded-xl hover:bg-white/10" href="#/progress">Progress</a>
+        </div>
+        <div class="mt-4 text-xs text-slate-200/80">
+          Tip: Use the bottom bar for quick navigation.
+        </div>
+      </div>
+    </aside>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

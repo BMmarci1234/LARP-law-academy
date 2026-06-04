@@ -1,0 +1,482 @@
+{
+  "version": 2,
+  "quizzes": [
+    {
+      "id": "welcome-to-larp-law-quiz",
+      "title": "Welcome to LARP Law Checkpoint",
+      "difficulty": "Beginner",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: What Is LARP Law?\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: Server Law vs Real Law should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Who Uses Law in RP?\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: How Law Makes Scenes Fair should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: Your First Case Path\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    },
+    {
+      "id": "constitutional-basics-quiz",
+      "title": "Constitutional Basics Checkpoint",
+      "difficulty": "Beginner",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: What the Charter Does\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: Life, Liberty, Property should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Speech and Press\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: Assembly and Petition should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: Privacy Basics\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    },
+    {
+      "id": "government-structure-quiz",
+      "title": "Government Structure Checkpoint",
+      "difficulty": "Beginner",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: The Three Branches\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: City Council Basics should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Ordinance vs Resolution\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: Mayor Basics should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: City Attorney Basics\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    },
+    {
+      "id": "court-system-quiz",
+      "title": "The Court System Checkpoint",
+      "difficulty": "Beginner",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: Superior Court\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: Supreme Court should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Bench Trials\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: Three-Person Juries should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: What Judges Do\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    },
+    {
+      "id": "civil-cases-quiz",
+      "title": "Civil Cases Checkpoint",
+      "difficulty": "Intermediate",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: Civil Case Basics\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: Illegal Detention should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Excessive Force\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: False Arrest should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: Negligence\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    },
+    {
+      "id": "criminal-cases-quiz",
+      "title": "Criminal Cases Checkpoint",
+      "difficulty": "Intermediate",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: Criminal Case Basics\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: Probable Cause should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Arraignment and Pleas\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: Bail in RP should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: Trial Rights\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    },
+    {
+      "id": "police-interactions-rights-quiz",
+      "title": "Police Interactions and Rights Checkpoint",
+      "difficulty": "Beginner",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: Traffic Stop Basics\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: Am I Free to Leave? should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Reasonable Suspicion\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: Consent Searches should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: Warrants\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    },
+    {
+      "id": "legal-skills-procedures-quiz",
+      "title": "Legal Skills and Procedures Checkpoint",
+      "difficulty": "Intermediate",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: Case Intake\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: Writing a Complaint should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Writing a Motion\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: Building a Timeline should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: Collecting Evidence\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    },
+    {
+      "id": "becoming-lawyer-larp-quiz",
+      "title": "Becoming a Lawyer in LARP Checkpoint",
+      "difficulty": "Advanced",
+      "passingScore": 70,
+      "questions": [
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 1: State Bar Basics\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 2: Lawyer Ethics should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 3: Courtroom Confidence\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "True or false: Lesson 4: Choose a Practice Area should be used to keep roleplay fair and clear.",
+          "answer": true,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In LARP, why does \"Lesson 5: Graduate Next Steps\" matter?",
+          "choices": [
+            "It helps players make a fair, clear scene",
+            "It makes every scene a real law school class",
+            "It lets one side ignore the court"
+          ],
+          "answerIndex": 0,
+          "explain": "The academy keeps rules practical. The goal is fair, clear, fast roleplay."
+        }
+      ]
+    }
+  ]
+}

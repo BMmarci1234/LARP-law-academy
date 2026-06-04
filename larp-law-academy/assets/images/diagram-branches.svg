@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Three branches diagram">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#06121f"/>
+      <stop offset="1" stop-color="#0A2540"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#00D4FF"/>
+      <stop offset="1" stop-color="#7CF7FF"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="560" fill="url(#bg)"/>
+  <circle cx="1040" cy="90" r="90" fill="#00D4FF" opacity="0.15" filter="url(#blur)"/>
+  <circle cx="160" cy="460" r="120" fill="#00D4FF" opacity="0.10" filter="url(#blur)"/>
+
+  <text x="60" y="70" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="34" font-weight="900" fill="#ffffff">
+    The Three Branches (LARP)
+  </text>
+  <text x="60" y="105" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="18" font-weight="700" fill="#cbd5e1" opacity="0.95">
+    Simple view: makes laws → enforces laws → judges cases
+  </text>
+
+  <!-- Cards -->
+  <g>
+    <rect x="70" y="160" width="320" height="280" rx="22" fill="#ffffff" opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+    <rect x="440" y="160" width="320" height="280" rx="22" fill="#ffffff" opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+    <rect x="810" y="160" width="320" height="280" rx="22" fill="#ffffff" opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+
+    <text x="100" y="215" font-family="Inter, system-ui" font-size="22" font-weight="900" fill="#ffffff">Legislative</text>
+    <text x="100" y="245" font-family="Inter, system-ui" font-size="16" font-weight="700" fill="#cbd5e1">City Council</text>
+    <text x="100" y="285" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Makes city laws</text>
+    <text x="100" y="315" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Votes on rules</text>
+    <text x="100" y="345" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Budget + policies</text>
+
+    <text x="470" y="215" font-family="Inter, system-ui" font-size="22" font-weight="900" fill="#ffffff">Executive</text>
+    <text x="470" y="245" font-family="Inter, system-ui" font-size="16" font-weight="700" fill="#cbd5e1">Mayor + City Attorney</text>
+    <text x="470" y="285" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Runs departments</text>
+    <text x="470" y="315" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Enforces laws</text>
+    <text x="470" y="345" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Prosecutors (often)</text>
+
+    <text x="840" y="215" font-family="Inter, system-ui" font-size="22" font-weight="900" fill="#ffffff">Judicial</text>
+    <text x="840" y="245" font-family="Inter, system-ui" font-size="16" font-weight="700" fill="#cbd5e1">Courts</text>
+    <text x="840" y="285" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Runs trials</text>
+    <text x="840" y="315" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Interprets laws</text>
+    <text x="840" y="345" font-family="Inter, system-ui" font-size="15" fill="#e2e8f0" opacity="0.95">• Appeals decisions</text>
+  </g>
+
+  <!-- Arrows -->
+  <g stroke="url(#accent)" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.95">
+    <path d="M 395 300 C 430 300, 410 300, 435 300"/>
+    <path d="M 765 300 C 800 300, 780 300, 805 300"/>
+  </g>
+  <g fill="#00D4FF">
+    <path d="M 434 288 L 460 300 L 434 312 Z"/>
+    <path d="M 804 288 L 830 300 L 804 312 Z"/>
+  </g>
+
+  <!-- Checks -->
+  <text x="600" y="492" text-anchor="middle" font-family="Inter, system-ui" font-size="16" font-weight="800" fill="#cbd5e1">
+    Checks & balances: each branch can limit the others (simple in LARP).
+  </text>
+</svg>
+

@@ -1,0 +1,52 @@
+:root{
+  color-scheme: light dark;
+  --navy: #0A2540;
+  --teal: #00D4FF;
+}
+
+/* Small polish */
+html, body { height: 100%; }
+body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+/* Make taps feel nicer on mobile */
+button, a { -webkit-tap-highlight-color: transparent; }
+
+/* Prevent content from hiding behind mobile bottom nav */
+.bottom-nav-spacer { height: 76px; }
+
+/* Glass card helper */
+.glass-card{
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Subtle hover lift (cards/buttons) */
+.hover-lift{
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+.hover-lift:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* Simple animation helpers */
+.fade-in { animation: fadeIn 220ms ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+.roleplay-tip{
+  background: linear-gradient(135deg, rgba(0,212,255,0.20), rgba(20,184,166,0.13));
+  border: 1px solid rgba(125, 249, 255, 0.28);
+  box-shadow: 0 18px 50px rgba(0, 212, 255, 0.10);
+}
+
+.glass-card .h-2,
+.glass-card .h-2\.5,
+.roleplay-tip {
+  transition: width 260ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+/* Drawer animation */
+.slide-in { animation: slideIn 180ms ease-out; }
+@keyframes slideIn { from { transform: translateX(12px); opacity: 0.6; } to { transform: translateX(0); opacity: 1; } }
